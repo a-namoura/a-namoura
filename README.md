@@ -31,7 +31,7 @@ Python projects completed through DataCamp, focusing on data filtering, aggregat
 
 ### [Remittance System](https://github.com/a-namoura/remittance-system)
 
-A full-stack prototype integrating a web application, database, and Solidity smart contracts on BNB Smart Chain Testnet. The project explores authenticated APIs, transaction state reconciliation, and wallet-linked transfers.
+My bachelor's graduation project at Al-Quds University: a full-stack remittance prototype integrating a web application, database, and Solidity smart contracts on BNB Smart Chain Testnet. The project explores authenticated APIs, transaction state reconciliation, and wallet-linked transfers.
 
 The repository includes implementation code, tests, architecture documentation and a [threat model](https://github.com/a-namoura/remittance-system/blob/main/docs/threat-model.md). It is an educational prototype, not a production financial service.
 
