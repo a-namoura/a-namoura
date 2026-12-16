@@ -1,113 +1,58 @@
-<div align="center">
+# Abdallah Al Namoura
 
-# Hey, I'm Abdallah Al Namoura 👋
+Computer science and software development | Algorithms, artificial intelligence and data analysis
 
-### Full-Stack Developer
+I'm interested in how computational methods solve problems, from search and constraint satisfaction to data analysis and reliable software systems. My projects include coursework from Al-Quds University, independent practice with Python, and full-stack applications.
 
-I build web applications that bring together **clean interfaces, dependable APIs, and data-driven backends**.
+[LinkedIn](https://www.linkedin.com/in/abdallah-namoura/) · [Email](mailto:abdullahnamura@gmail.com)
 
-**React · Node.js · Express · MongoDB · TypeScript**
+## Algorithms and artificial intelligence
 
-<p>
-  <a href="https://www.linkedin.com/in/abdallah-namoura/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="mailto:abdullahnamura@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"></a>
-  <a href="https://github.com/a-namoura?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"></a>
-</p>
+These projects were developed for the Artificial Intelligence Lab at Al-Quds University. They include implementations and accompanying lab reports.
 
-</div>
+| Project | Methods and questions |
+| --- | --- |
+| [CSP Exam Scheduling](https://github.com/a-namoura/csp-exam-scheduling) | Models exam timetabling as a constraint satisfaction problem. Compares backtracking with and without AC-3 domain pruning. |
+| [Eight Queens Problem](https://github.com/a-namoura/eight-queens-problem) | Implements hill climbing and simulated annealing using an attacking-pairs objective function. Explores local minima and probabilistic search. |
+| [Greedy Best-First Search vs. A*](https://github.com/a-namoura/gbfs-vs-a-star-pathfinding) | Compares heuristic-only and cost-aware search on a weighted graph of Romanian cities. In the included example, A* finds a 418 km route versus 450 km for greedy search. |
 
----
+The comparisons are small educational examples rather than large-scale benchmarks.
 
-## 👨‍💻 About Me
+## Data analysis
 
-I'm a full-stack developer interested in building practical applications from the **frontend experience** to the **backend services and databases** that power them.
+Python projects completed through DataCamp, focusing on data filtering, aggregation and visualization.
 
-My primary focus is web development with React, Node.js, and MongoDB. Beyond that, I enjoy exploring **blockchain**, **artificial intelligence**, and **data analysis** through hands-on projects.
+| Project | Analysis |
+| --- | --- |
+| [Analyzing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Hourly crime counts, nighttime incidents by LAPD area, and recorded victim age distributions. |
+| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualization of duration by release year. |
 
-## 🚀 Featured Projects
+## Software systems
 
-### 💸 [Remittance System](https://github.com/a-namoura/remittance-system)
+### [Remittance System](https://github.com/a-namoura/remittance-system)
 
-**Full-Stack Application · Blockchain Integration**
+A full-stack prototype integrating a web application, database, and Solidity smart contracts on BNB Smart Chain Testnet. The project explores authenticated APIs, transaction state reconciliation, and wallet-linked transfers.
 
-A remittance prototype that combines a React interface, an Express API, MongoDB persistence, and Solidity smart contracts on BNB Smart Chain Testnet.
+The repository includes implementation code, tests, architecture documentation and a [threat model](https://github.com/a-namoura/remittance-system/blob/main/docs/threat-model.md). It is an educational prototype, not a production financial service.
 
-- Account and wallet flows, transfer requests, transaction history, and administration.
-- Authenticated APIs, database persistence, and on-chain transaction reconciliation.
+### [Personal Expense Tracker](https://github.com/a-namoura/expense-tracker)
 
-`React` · `Vite` · `Tailwind CSS` · `Node.js` · `Express` · `MongoDB` · `Solidity`
+A database lab project from Al-Quds University. Implements authenticated expense management and monthly category aggregation using React, Express and MongoDB.
 
-**[Explore the code and architecture →](https://github.com/a-namoura/remittance-system#architecture)**
+### Other projects
 
-<sub>Educational/testnet prototype; not a live financial service.</sub>
+- [React + Express Starter](https://github.com/a-namoura/my-react-node): a small frontend/backend example with Docker setup.
+- [KanaDojo](https://github.com/a-namoura/kana-dojo): a fork of the open-source Japanese-learning platform, explored as a Next.js and TypeScript codebase.
 
----
+## Technical skills
 
-### 📊 [Personal Expense Tracker](https://github.com/a-namoura/expense-tracker)
+| Area | Tools and methods |
+| --- | --- |
+| Programming | Python, JavaScript, TypeScript, Solidity |
+| Algorithms | Graph search, heuristic search, backtracking, constraint propagation, local search |
+| Data analysis | pandas, NumPy, Matplotlib, Seaborn |
+| Software development | React, Next.js, Node.js, Express, REST APIs |
+| Databases | MongoDB, MySQL |
+| Development tools | Git, Docker, Linux |
 
-**Full-Stack Application · Database Design**
-
-An expense management application built for the Database II Lab at Al-Quds University, connecting a React frontend to an Express API and MongoDB.
-
-- Registration and JWT-based authentication.
-- Expense entry and management, with monthly totals grouped by category.
-
-`React` · `JavaScript` · `Node.js` · `Express` · `MongoDB` · `Mongoose`
-
-**[Explore the project →](https://github.com/a-namoura/expense-tracker)**
-
-<sub>Educational project with additional security and deployment work documented in its README.</sub>
-
----
-
-## 🧩 More Projects
-
-| Project | What it explores |
-| :--- | :--- |
-| 🌐 [React + Express Starter](https://github.com/a-namoura/my-react-node) | A small frontend/backend starter with an Express greeting API and Docker setup. |
-| 🗓️ [CSP Exam Scheduling](https://github.com/a-namoura/csp-exam-scheduling) | Constraint satisfaction using backtracking and AC-3. |
-| ♟️ [Eight Queens Problem](https://github.com/a-namoura/eight-queens-problem) | Hill climbing and simulated annealing for local search. |
-| 🗺️ [GBFS vs. A* Pathfinding](https://github.com/a-namoura/gbfs-vs-a-star-pathfinding) | Comparing heuristic pathfinding approaches on the Romania map. |
-| 🎬 [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and genres in the 1990s using pandas and Matplotlib. |
-| [Analyzing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Crime patterns by hour, patrol area, and victim age using pandas and Seaborn. |
-
-**Open-source exploration:** [KanaDojo (fork)](https://github.com/a-namoura/kana-dojo) — a fork of the [KanaDojo project](https://github.com/lingdojo/kana-dojo), a Japanese-learning platform built with Next.js and TypeScript.
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Backend & Databases
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & Other Interests
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-
----
-
-<div align="center">
-
-## 📬 Let's Connect
-
-Interested in discussing web development, projects, or collaboration?
-
-[**LinkedIn**](https://www.linkedin.com/in/abdallah-namoura/) · [**Email**](mailto:abdullahnamura@gmail.com) · [**GitHub**](https://github.com/a-namoura)
-
-<sub>Thanks for stopping by — feel free to explore my repositories.</sub>
-
-</div>
+I'm looking to deepen my understanding of computational methods through more rigorous experiments, reproducible evaluations and research-oriented projects.
