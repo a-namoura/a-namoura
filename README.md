@@ -68,7 +68,8 @@ An expense management application built for the Database II Lab at Al-Quds Unive
 | 🗓️ [CSP Exam Scheduling](https://github.com/a-namoura/csp-exam-scheduling) | Constraint satisfaction using backtracking and AC-3. |
 | ♟️ [Eight Queens Problem](https://github.com/a-namoura/eight-queens-problem) | Hill climbing and simulated annealing for local search. |
 | 🗺️ [GBFS vs. A* Pathfinding](https://github.com/a-namoura/gbfs-vs-a-star-pathfinding) | Comparing heuristic pathfinding approaches on the Romania map. |
-| 🎬 [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Data exploration and visualization with pandas and Matplotlib. |
+| 🎬 [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and genres in the 1990s using pandas and Matplotlib. |
+| [Analyzing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Crime patterns by hour, patrol area, and victim age using pandas and Seaborn. |
 
 **Open-source exploration:** [KanaDojo (fork)](https://github.com/a-namoura/kana-dojo) — a fork of the [KanaDojo project](https://github.com/lingdojo/kana-dojo), a Japanese-learning platform built with Next.js and TypeScript.
 
