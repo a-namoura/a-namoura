@@ -56,9 +56,10 @@ A database lab project from Al-Quds University. Implements authenticated expense
 | Programming | Python, JavaScript, TypeScript, Solidity |
 | Blockchain | Solidity, EVM smart contracts, Hardhat, ethers.js, on-chain/off-chain reconciliation |
 | Algorithms | Graph search, heuristic search, backtracking, constraint propagation, local search |
-| Data analysis | pandas, NumPy, Matplotlib, Seaborn |
+| Machine learning and forecasting | PyTorch, scikit-learn, LSTM networks, federated learning, CUDA |
+| Data analysis | pandas, NumPy, SciPy, Matplotlib, Seaborn |
 | Software development | React, Next.js, Node.js, Express, REST APIs |
 | Databases | MongoDB, MySQL |
-| Development tools | Git, Docker, Linux |
+| Development tools | Git, Docker, Linux, pytest, PyYAML |
 
 I'm looking to deepen my understanding of computational methods through more rigorous experiments, reproducible evaluations and research-oriented projects.
