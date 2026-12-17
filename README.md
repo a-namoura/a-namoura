@@ -30,12 +30,13 @@ The comparisons are small educational examples rather than large-scale benchmark
 
 ## Data analysis
 
-Python projects completed through DataCamp, focusing on data filtering, aggregation and visualization.
+Python projects completed through DataCamp, focusing on data filtering, aggregation and visualisation.
 
 | Project | Analysis |
 | --- | --- |
 | [Analyzing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Hourly crime counts, nighttime incidents by LAPD area, and recorded victim age distributions. |
-| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualization of duration by release year. |
+| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualisation of duration by release year. |
+| [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Average sleep duration and quality by occupation, and insomnia rates by BMI category, using data from 374 individuals. |
 
 ## Other software projects
 
