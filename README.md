@@ -32,12 +32,12 @@ The comparisons are small educational examples rather than large-scale benchmark
 
 Python projects completed through DataCamp, focusing on data filtering, aggregation and visualisation.
 
-| Project | Analysis |
+| Project | Project focus |
 | --- | --- |
-| [Analysing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Hourly crime counts, nighttime incidents by LAPD area, and recorded victim age distributions. |
-| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualisation of duration by release year. |
-| [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Average sleep duration and quality by occupation, and insomnia rates by BMI category, using data from 374 individuals. |
-| [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime) | A DataCamp Python project using the standard-library `datetime` and `timedelta` modules to format Unix timestamps, estimate arrival dates, and calculate days remaining until delivery. |
+| [Analysing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Crime patterns by hour and LAPD area, alongside victim age distributions. |
+| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie-duration patterns by release year, including short action films from the 1990s. |
+| [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Sleep duration and quality by occupation, alongside insomnia rates by BMI category. |
+| [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime) | Date and time operations, including Unix timestamp formatting, arrival-date calculations, and delivery countdowns using Python's `datetime` and `timedelta` modules. |
 
 ## Other software projects
 
