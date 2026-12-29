@@ -1,6 +1,6 @@
 # Abdallah Al Namoura
 
-Computer science | Blockchain systems, algorithms, artificial intelligence and data analysis
+B.Sc. IT | Blockchain, artificial intelligence and data analysis
 
 I'm interested in how computational methods solve problems, from blockchain-based transaction systems and smart contracts to search, constraint satisfaction and data analysis. My projects include coursework from Al-Quds University, independent practice with Python, and full-stack applications.
 
