@@ -37,12 +37,7 @@ Python projects completed through DataCamp, focusing on data filtering, aggregat
 | [Analysing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Hourly crime counts, nighttime incidents by LAPD area, and recorded victim age distributions. |
 | [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualisation of duration by release year. |
 | [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Average sleep duration and quality by occupation, and insomnia rates by BMI category, using data from 374 individuals. |
-
-## Python programming
-
-### [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime)
-
-A Python project exploring date and time manipulation with the standard-library `datetime` module. Implements reusable functions to format Unix timestamps, estimate arrival dates through date arithmetic, and calculate the number of days remaining until a scheduled delivery. Uses `datetime` and `timedelta` without third-party dependencies.
+| [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime) | A DataCamp Python project using the standard-library `datetime` and `timedelta` modules to format Unix timestamps, estimate arrival dates, and calculate days remaining until delivery. |
 
 ## Other software projects
 
