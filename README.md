@@ -38,6 +38,12 @@ Python projects completed through DataCamp, focusing on data filtering, aggregat
 | [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie durations and short action films from the 1990s, with a visualisation of duration by release year. |
 | [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Average sleep duration and quality by occupation, and insomnia rates by BMI category, using data from 374 individuals. |
 
+## Python programming
+
+### [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime)
+
+A Python project exploring date and time manipulation with the standard-library `datetime` module. Implements reusable functions to format Unix timestamps, estimate arrival dates through date arithmetic, and calculate the number of days remaining until a scheduled delivery. Uses `datetime` and `timedelta` without third-party dependencies.
+
 ## Other software projects
 
 ### [Personal Expense Tracker](https://github.com/a-namoura/expense-tracker)
