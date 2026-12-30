@@ -30,14 +30,15 @@ The comparisons are small educational examples rather than large-scale benchmark
 
 ## Data analysis
 
-Python projects completed through DataCamp, focusing on data filtering, aggregation and visualisation.
+DataCamp projects covering Python, SQL, data filtering, aggregation and visualisation. The source files and project notes are organised in the [DataCamp Projects repository](https://github.com/a-namoura/datacamp-projects).
 
 | Project | Project focus |
 | --- | --- |
-| [Analysing Crime in Los Angeles](https://github.com/a-namoura/los-angeles-crimes) | Crime patterns by hour and LAPD area, alongside victim age distributions. |
-| [Investigating Netflix Movies](https://github.com/a-namoura/netflix-movies) | Movie-duration patterns by release year, including short action films from the 1990s. |
-| [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/sleep-health) | Sleep duration and quality by occupation, alongside insomnia rates by BMI category. |
-| [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/interstellar-datetime) | Date and time operations, including Unix timestamp formatting, arrival-date calculations, and delivery countdowns using Python's `datetime` and `timedelta` modules. |
+| [Analysing Crime in Los Angeles](https://github.com/a-namoura/datacamp-projects/tree/main/data-analysis/analysing-crime-in-los-angeles) | Crime patterns by hour and LAPD area, alongside victim age distributions. |
+| [Investigating Netflix Movies](https://github.com/a-namoura/datacamp-projects/tree/main/data-analysis/investigating-netflix-movies) | Movie-duration patterns by release year, including short action films from the 1990s. |
+| [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/datacamp-projects/tree/main/data-analysis/analysing-sleep-health-and-lifestyle) | Sleep duration and quality by occupation, alongside insomnia rates by BMI category. |
+| [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/datacamp-projects/tree/main/python/interstellar-delivery) | Date and time operations, including Unix timestamp formatting, arrival-date calculations, and delivery countdowns using Python's `datetime` and `timedelta` modules. |
+| [Analysing Students' Mental Health](https://github.com/a-namoura/datacamp-projects/tree/main/sql/analysing-students-mental-health) | PostgreSQL analysis of international students' mental-health scores by length of stay. |
 
 ## Other software projects
 
