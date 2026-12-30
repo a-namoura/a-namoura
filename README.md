@@ -38,7 +38,7 @@ DataCamp projects covering Python, SQL, data filtering, aggregation and visualis
 | [Investigating Netflix Movies](https://github.com/a-namoura/datacamp-projects/tree/main/data-analysis/investigating-netflix-movies) | Movie-duration patterns by release year, including short action films from the 1990s. |
 | [Analysing Sleep Health and Lifestyle](https://github.com/a-namoura/datacamp-projects/tree/main/data-analysis/analysing-sleep-health-and-lifestyle) | Sleep duration and quality by occupation, alongside insomnia rates by BMI category. |
 | [Interstellar Delivery: Mastering Datetime in Python](https://github.com/a-namoura/datacamp-projects/tree/main/python/interstellar-delivery) | Date and time operations, including Unix timestamp formatting, arrival-date calculations, and delivery countdowns using Python's `datetime` and `timedelta` modules. |
-| [Analysing Students' Mental Health](https://github.com/a-namoura/datacamp-projects/tree/main/sql/analysing-students-mental-health) | PostgreSQL analysis of international students' mental-health scores by length of stay. |
+
 
 ## Other software projects
 
